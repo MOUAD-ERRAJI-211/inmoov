@@ -1,0 +1,32 @@
+# ──────────────────────────────────────────────────────
+# InMoov Smart Home Assistant — Dependencies
+# Python 3.10 recommended
+# ──────────────────────────────────────────────────────
+
+# Computer vision + face recognition
+opencv-contrib-python>=4.8.0   # IMPORTANT: must be contrib, not plain opencv-python
+numpy>=1.24.0
+
+# Speech-to-text — Vosk (offline, streaming, no FFmpeg)
+vosk>=0.3.45
+# Download model separately from https://alphacephei.com/vosk/models
+# Recommended:
+#   Arabic  : vosk-model-ar-mgb2-0.4        (~320 MB)
+#   English : vosk-model-small-en-us-0.15   (~50  MB)
+# Extract into models/ folder.
+
+# Audio recording + playback
+sounddevice>=0.4.6
+soundfile>=0.12.1
+
+# Arduino serial communication (jaw control)
+pyserial>=3.5
+
+# Text-to-speech (free Microsoft Edge neural voices)
+edge-tts>=6.1.9
+
+# Async helpers
+nest-asyncio>=1.6.0
+
+# Coloured terminal output
+colorama>=0.4.6
